@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "algorithm": "sha256",
+  "skill_path": "skills/writing",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "0d7749512c07cbd78d0b32bd4b93188cee302c67c324977a2f627fe06141c1fe"
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "04ba4f6a5f82974b7b46adc804d34f43cc5cf228e2b3fc2bf868b090e2f65462"
+    },
+    {
+      "path": "assets/workbook.md",
+      "sha256": "9de730fec329c045c08e78e931093a575e9811ada3d791a9dbe2a497b75a8325"
+    },
+    {
+      "path": "references/example.md",
+      "sha256": "d11217c9230ea67aff6df8b6098688b066f16681c0f420f3cc0ef38c9138d01d"
+    },
+    {
+      "path": "references/guide.md",
+      "sha256": "881f427d69b0c60027bc69aa6797358cf2af727d542db1d008ce14e823d16dde"
+    },
+    {
+      "path": "references/source.md",
+      "sha256": "81b21ecdb3c28c571224d5d5eb03a09037a8f1ac747c268d34236819b4828e28"
+    }
+  ]
+}

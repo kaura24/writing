@@ -1,0 +1,9 @@
+.local/
+reports/
+.env
+.env.*
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.log
